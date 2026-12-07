@@ -15,6 +15,7 @@
 ## <a name="page_01" class="page-number">1.0</a> Mercenaries Wanted Errata
 
 - The tournament example on page 18 says that the Emerald Acolytes only have 3 control/duelist tags, but they should actually have 5. The Savvas Soultether's ability was not considered.
+- Job Card, "Ambush the Crossroad Thieves" - the bonus should have a single merc icon.
 
 ![divider](/assets/images/divider2.png)
 
