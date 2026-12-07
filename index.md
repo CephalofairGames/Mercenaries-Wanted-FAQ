@@ -24,7 +24,7 @@
 
 ![divider](/assets/images/divider.png)
 <br>
-## <a name="page_11" class="page-number">11.0</a> Changelog (from release, v1.0 onwards)
+## <a name="page_11" class="page-number">3.0</a> Changelog (from release, v1.0 onwards)
 
 Note that only major rulings and/or clarifications will be listed here. Typo fixes and the like will not be reflected, below.
 
