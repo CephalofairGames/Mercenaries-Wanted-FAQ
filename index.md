@@ -2,7 +2,7 @@
 
 # **Official FAQ for Mercenaries Wanted, a Gloomhaven Drafting Game**
 
-*Last Updated 2026-12-07*
+*Last Updated 2026-12-11*
 
 1. <a href="#page_01">Errata</a>
 1. <a href="#page_02">Frequently Asked Questions</a>
@@ -21,7 +21,7 @@
 
 ### <a name="page_02" class="page-number">2.0</a> Frequently Asked Questions
 
-- This space ia currently blank.
+- Valrath Nightshroud: The Valrath Nightshroud must be revealed to activate its ability during Job rounds.
 
 ![divider](/assets/images/divider.png)
 <br>
@@ -30,6 +30,7 @@
 Note that only major rulings and/or clarifications will be listed here. Typo fixes and the like will not be reflected, below.
 
 - 2026-12-07 - v1.0 initial release, with Errata
+- 2026-12-11 - Valrath Nightshroud clarification
 
 
 <script>
